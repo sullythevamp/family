@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Family Christmas ❤️</title>
+    <link rel="stylesheet" href="family.css">
+</head>
+<body class="family-page">
+    <main class="family-container">
+        <header class="family-header">
+            <p class="welcome-small">CHRISTMAS 2026</p>
+            <h1>A Little Something<br>For Everyone</h1>
+            <p class="family-intro">
+                Every person here holds a special place in my heart.
+                Choose your name to open your Christmas surprise.
+            </p>
+        </header>
+        <section class="family-grid">
+            <button class="family-card" onclick="selectPerson('dad')">
+                <span class="card-icon">👨‍👦</span>
+                <h2>Dad</h2>
+                <p>A little message for you</p>
+                <span class="card-arrow">→</span>
+            </button>
+            <button class="family-card" onclick="selectPerson('mum')">
+                <span class="card-icon">🌷</span>
+                <h2>Mum</h2>
+                <p>A little message for you</p>
+                <span class="card-arrow">→</span>
+            </button>
+            <button class="family-card" onclick="selectPerson('bobo')">
+                <span class="card-icon">🤝</span>
+                <h2>Bobo T</h2>
+                <p>A little message for you</p>
+                <span class="card-arrow">→</span>
+            </button>
+            <button class="family-card" onclick="selectPerson('kenny')">
+                <span class="card-icon">💙</span>
+                <h2>Kenny</h2>
+                <p>A little message for you</p>
+                <span class="card-arrow">→</span>
+            </button>
+            <button class="family-card" onclick="selectPerson('damilohun')">
+                <span class="card-icon">💗</span>
+                <h2>Damilohun</h2>
+                <p>A little message for you</p>
+                <span class="card-arrow">→</span>
+            </button>
+        </section>
+        <section class="password-panel" id="passwordPanel" hidden>
+            <button class="close-button" onclick="closePassword()">
+                ×
+            </button>
+            <div class="password-icon">🔐</div>
+            <h2 id="selectedName">Your Christmas Surprise</h2>
+            <p>Enter your special password to continue.</p>
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter your password"
+                autocomplete="off"
+            >
+            <button class="unlock-button" onclick="unlockLetter()">
+                Open My Letter →
+            </button>
+            <p id="errorMessage" class="error-message"></p>
+        </section>
+        <footer class="family-footer">
+            Made with love, just for family. ❤️
+        </footer>
+    </main>
+    <script src="family.js"></script>
+</body>
+</html>
